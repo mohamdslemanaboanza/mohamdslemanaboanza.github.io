@@ -6,7 +6,7 @@
 <style>
 @page{size:A4;margin:10mm 12mm}
 *{box-sizing:border-box}
-body{font-family:Carlito,Calibri,"Helvetica Neue",Arial,sans-serif;font-size:9.2pt;line-height:1.23;color:#111;margin:0}
+body{font-family:Carlito,Calibri,"Helvetica Neue",Arial,sans-serif;font-size:9.2pt;line-height:1.21;color:#111;margin:0}
 h1{font-size:20pt;margin:0;letter-spacing:.02em}
 .sub{font-size:12pt;font-weight:600;color:#1f3a5f;margin:2px 0 4px}
 .contact{font-size:9.5pt;color:#333}
@@ -94,7 +94,6 @@ li{margin:0 0 1px}
 <li>Built the end-to-end motor insurance purchase flow (vehicle details → live offers from multiple insurers → comparison → checkout and payment) as a four-step Jetpack Compose wizard.</li>
 <li>Contributed to architecting a multi-module codebase of 30+ Gradle modules with api/impl separation, using MVI (reducers, middlewares, effects) and Dagger/Anvil dependency injection.</li>
 <li>Integrated HyperPay payment methods (mada, Visa/Mastercard, MisPay) with server-driven payment-method availability, OTP-verified checkout, and payment result tracking.</li>
-<li>Implemented live offer aggregation with parallel per-company quote fetching, shimmer loading states, price sorting and filtering, deductible selection, additional coverages, and side-by-side comparison.</li>
 <li>Developed secure networking with AES-encrypted API payloads and token refresh, plus identity features including OTP login, biometric authentication, IBAN verification for payouts, and vehicle ownership transfer.</li>
 <li>Delivered a reusable Compose component library (searchable dropdowns, OTP views, countdown timers, payment grids) and full Arabic/English localisation with RTL and runtime language switching.</li>
 </ul>
@@ -152,10 +151,17 @@ li{margin:0 0 1px}
 </div>
 
 <div class="proj avoid">
-<div class="name">Trip500 — Budget Trip Planner &nbsp;<span class="stack">trip-500.web.app</span></div>
-<div class="stack">Compose Multiplatform (CMP), REST APIs, Web</div>
+<div class="name">Loop (لووب) — Savings-Circle App for Jordan &nbsp;<span class="stack">App Store · Google Play</span></div>
+<div class="stack">Kotlin Multiplatform, Compose Multiplatform, Koin, Firebase (Phone Auth, Firestore, Storage, FCM, Cloud Functions)</div>
 <ul>
-<li>Built a Compose Multiplatform app (shared UI for Android and iOS) with AI-powered itineraries and budget allocation from real-time travel pricing, plus a companion web app.</li>
+<li>Built solo for Android and iOS from one Kotlin codebase: invite links, a transparent draw, payment records, reminders and turn swaps, plus team-run public circles with an admin web dashboard, emulator-tested Firestore rules and remote feature flags.</li>
+</ul>
+</div>
+
+<div class="proj avoid">
+<div class="name">Trip500 — Budget Trip Planner &nbsp;<span class="stack">trip-500.web.app · Compose Multiplatform, REST APIs</span></div>
+<ul>
+<li>Built a Compose Multiplatform app for Android and iOS with AI-generated itineraries and budget allocation from live travel prices.</li>
 </ul>
 </div>
 

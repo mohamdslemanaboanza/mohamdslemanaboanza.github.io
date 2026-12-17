@@ -201,7 +201,7 @@ section{scroll-margin-top:72px}
 /* product grid: two featured products on top, three below; client work as 2x2 */
 @media (min-width:900px){
   .grid.feat{grid-template-columns:repeat(6,1fr)}
-  .grid.feat>.card{grid-column:span 2}
+  .grid.feat>.card{grid-column:span 3}
   .grid.feat>.card.featured{grid-column:span 3}
   .grid.two{grid-template-columns:repeat(2,1fr)}
 }

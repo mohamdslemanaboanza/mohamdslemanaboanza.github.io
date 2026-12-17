@@ -121,6 +121,39 @@ window.PROJECTS = [
     ]
   },
   {
+    slug: "loop",
+    name: "Loop",
+    tagline: "Savings-circle (jam'iya) app for Jordan, live on the App Store and Google Play.",
+    tag: "Founder · Android · iOS · Web",
+    period: "Oct 2026 – Present",
+    role: "Founder: design, mobile apps, backend, admin dashboard and website",
+    image: "images/loop.jpg",
+    gallery: ["images/gallery/loop-1.jpg", "images/gallery/loop-2.jpg", "images/gallery/loop-3.jpg", "images/gallery/loop-4.jpg", "images/gallery/loop-5.jpg"],
+    links: [{ label: "App Store", href: "https://apps.apple.com/jo/app/id6828833779" }, { label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.jamiyajo.app" }, { label: "jamiyajo.com", href: "https://jamiyajo.com" }],
+    stack: ["Kotlin Multiplatform", "Compose Multiplatform", "Koin", "Ktor", "Firebase Auth", "Firestore", "Storage", "Cloud Functions", "FCM"],
+    overview: [
+      "Loop (لووب) moves the jam'iya, the savings circle many Jordanians run in notebooks and WhatsApp groups, into an app. The organizer sets the amount, duration and members once and shares an invite link; Loop tracks who paid, whose turn it is and what is left, and reminds everyone before each due date. Members pay each other directly, so the app never holds money.",
+      "I designed and built it end to end: the brand and design system, one Kotlin Multiplatform codebase with shared Compose UI for Android and iOS, the Firebase backend with Cloud Functions, the invite-link website and an admin web dashboard. It is live on the App Store and Google Play."
+    ],
+    features: [
+      "Phone sign-in with OTP; the number is never shown to other members",
+      "Private circles with one-tap invite links",
+      "A transparent draw everyone sees, or the organizer's order guided by members' preferences",
+      "Payment record for every cycle with receipt photos, plus payout confirmation",
+      "Reminders before each payment and alerts to the organizer",
+      "Turn swaps accepted by both members and confirmed by the organizer",
+      "Public circles run by the team: browse, filter and apply from the app",
+      "Commitment record per member, Arabic and English, light and dark themes"
+    ],
+    highlights: [
+      "One Kotlin Multiplatform codebase with Compose Multiplatform UI and Koin, shipped to both stores",
+      "Firebase Phone Auth, Firestore and Storage with security rules covered by emulator tests, FCM pushes and Cloud Functions for reminders and status mirroring",
+      "Remote feature flags in Firestore let the team switch features per platform without a new release, which kept App Review moving",
+      "Admin web dashboard for public circles: applications, approvals with fixed reason codes and member records",
+      "Invite links on jamiyajo.com open the app through Android App Links and iOS Universal Links"
+    ]
+  },
+  {
     slug: "trip500",
     name: "Trip500",
     tagline: "AI travel planner that builds a trip around your budget.",
